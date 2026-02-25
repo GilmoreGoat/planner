@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header Section -->
+        <header class="dashboard-header">
+            <div class="cover-image">
+                <!-- Placeholder for cover image -->
+            </div>
+            <div class="header-content">
+                <div class="profile-icon">
+                    <span class="icon-placeholder">★</span>
+                </div>
+                <h1 class="dashboard-title" contenteditable="true">Personal Dashboard</h1>
+            </div>
+        </header>
+
+        <!-- Weather Widget (Mock) -->
+        <section class="weather-widget">
+            <div class="weather-current">
+                <span class="temp">72°F</span>
+                <span class="condition">Sunny</span>
+            </div>
+            <div class="weather-forecast">
+                <div class="forecast-day"><span>M</span><span>70°</span></div>
+                <div class="forecast-day"><span>T</span><span>72°</span></div>
+                <div class="forecast-day"><span>W</span><span>68°</span></div>
+                <div class="forecast-day"><span>T</span><span>75°</span></div>
+                <div class="forecast-day"><span>F</span><span>74°</span></div>
+            </div>
+        </section>
+
+        <!-- Life Areas Grid -->
+        <section class="life-areas">
+            <h2 class="section-title">Life Areas</h2>
+            <div class="cards-grid">
+                <div class="card area-card">
+                    <div class="card-image home-img"></div>
+                    <span class="card-title">Home Management</span>
+                </div>
+                <div class="card area-card">
+                    <div class="card-image health-img"></div>
+                    <span class="card-title">Health + Wellness</span>
+                </div>
+                <div class="card area-card">
+                    <div class="card-image leisure-img"></div>
+                    <span class="card-title">Leisure</span>
+                </div>
+                <div class="card area-card">
+                    <div class="card-image finance-img"></div>
+                    <span class="card-title">Finance</span>
+                </div>
+                <div class="card area-card">
+                    <div class="card-image work-img"></div>
+                    <span class="card-title">Work</span>
+                </div>
+                <div class="card new-card">
+                    <span class="plus-icon">+</span>
+                    <span class="card-title">New</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content (Two Columns) -->
+        <div class="main-content">
+            <!-- Sidebar: Quick Links -->
+            <aside class="sidebar">
+                <h2 class="section-title">Quick Links</h2>
+                <ul class="link-list">
+                    <li><span class="link-icon">📅</span> Weekly Planning</li>
+                    <li><span class="link-icon">✨</span> Affirmations</li>
+                    <li><span class="link-icon">📚</span> Reading Hub</li>
+                    <li><span class="link-icon">🥗</span> Meal Planner</li>
+                    <li><span class="link-icon">📈</span> Business Revenue</li>
+                </ul>
+            </aside>
+
+            <!-- Main Area: Brain Dump & Tasks -->
+            <main class="content-area">
+                <section class="brain-dump">
+                    <h2 class="section-title">Brain Dump</h2>
+                    <div class="task-input-container">
+                        <input type="text" id="brain-dump-input" placeholder="Add task below..." autocomplete="off">
+                        <button id="add-task-btn" class="add-btn">+ New</button>
+                    </div>
+                    <ul id="brain-dump-list" class="task-list">
+                        <!-- Tasks will be added here via JS -->
+                    </ul>
+                </section>
+
+                <section class="my-tasks">
+                    <h2 class="section-title">My Tasks</h2>
+                    <ul class="task-list">
+                        <li class="task-item"><input type="checkbox"> Review quarterly goals</li>
+                        <li class="task-item"><input type="checkbox"> Email marketing team</li>
+                        <li class="task-item"><input type="checkbox"> Update budget spreadsheet</li>
+                    </ul>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
